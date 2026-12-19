@@ -116,7 +116,7 @@ export class RestClient {
 
   private async createError(response: Response): Promise<Error> {
     const text = await response.text();
-    let data: JSONValue = text;
+    let data: JSONValue;
 
     try {
       data = JSON.parse(text) as JSONValue;
