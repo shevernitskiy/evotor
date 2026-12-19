@@ -3,7 +3,7 @@ param(
 )
 
 bun run version $version
-bun run build:npm $version
+bun run build:npm
 cd npm
 npm publish --access public
 cd ..

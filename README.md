@@ -563,7 +563,7 @@ package, and creates a GitHub release.
 
 ```bash
 bun run version 0.1.0        # bump package.json + jsr.json
-bun run build:npm 0.1.0      # build the npm package into ./npm
+bun run build:npm            # build the npm package into ./npm
 ```
 
 A local release (npm + GitHub release) can be done with `scripts/release.ps1`.
